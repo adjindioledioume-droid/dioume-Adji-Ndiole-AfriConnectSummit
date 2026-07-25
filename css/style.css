@@ -146,8 +146,30 @@ section {
     z-index: 100;
     background-color: var(--light-grad);
     border-bottom: 1px solid rgba(43, 35, 32, 0.1);
+    transition: background-color 0.4s ease, padding 0.4s ease, box-shadow 0.4s ease;
 }
 
+/* apparence de la navbar une fois qu'on a scrollé (classe ajoutée en JS) */
+.navbar.scrolled {
+    background-color: var(--dark-color);
+    box-shadow: 0 4px 25px rgba(0, 0, 0, 0.25);
+}
+
+.navbar.scrolled .container{
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+.navbar.scrolled .lien a,
+.navbar.scrolled a{
+    color: var(--light-grad);
+}
+.navbar.scrolled a span{
+    color: var(--second-color);
+}
+.navbar.scrolled .lien a:hover,
+.navbar.scrolled .lien a:active{
+    color: var(--second-color);
+}
 .navbar .container {
     padding: var(--spacing);
     display: flex;
@@ -1009,8 +1031,8 @@ section {
     .speakers-grid { grid-template-columns: 1fr; }
     .jours { flex-direction: column; align-items: stretch; }
     .btn-jour { width: 100%; }
-    .tableau { font-size: 0.85rem; }
-    .tableau th, .tableau td { padding: 10px; }
+    .tableau { font-size: 0.7rem; }
+    .tableau th, .tableau td { padding: 6px 4px;word-break: break-word; }
     .theme { grid-template-columns: 1fr; }
     .filtre { gap: 8px; }
     .btn-filtre { padding: 8px 16px; font-size: 0.8rem; }

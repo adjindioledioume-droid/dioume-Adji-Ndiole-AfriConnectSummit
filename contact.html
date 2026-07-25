@@ -57,7 +57,7 @@
       </div>
 
       <div class="champ">
-        <label for="Email" class="label">Emailt</label>
+        <label for="Email" class="label">Email</label>
         <input type="email" class="input" id="Email" name="email">
         <span></span>
       </div>
@@ -72,10 +72,10 @@
         <label class="label">Type de participation</label>
         <select name="participation" id="Participation" class="select">
           <option value="">-- Choisir </option>
-          <option value="">Participant</option>
-          <option value="">Intervenant</option>
-          <option value="">sponsor</option>
-          <option value="">Presse</option>
+          <option value="participant">Participant</option>
+          <option value="intervenant">Intervenant</option>
+          <option value="sponsor">sponsor</option>
+          <option value="presse">Presse</option>
         </select>
         <span class="erreur"></span>
       </div>
@@ -103,7 +103,7 @@
         <span class="erreur"></span>
       </div>
 
-      <button class="btn" id="btn-envoyer">Envoyer ma demande</button>
+      <button class="btn btn-primary" id="btn-envoyer">Envoyer ma demande</button>
 
       <div class="message" id="message-succes">
         Votre incription a bien été envoyée ! Succée 
